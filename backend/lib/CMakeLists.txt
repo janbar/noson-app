@@ -117,8 +117,8 @@ if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/noson/CMakeLists.txt)
 else()
     if(NOT LIBNOSON_GIT_MASTER)
         download_project(PROJ noson
-          URL "${CMAKE_CURRENT_SOURCE_DIR}/noson-2.14.4.tar.gz"
-          URL_HASH MD5=f0b77334a0fd953cb21f03ba955f22be
+          URL "${CMAKE_CURRENT_SOURCE_DIR}/noson-2.14.5.tar.gz"
+          URL_HASH MD5=e855af16e66cf5303c8da7ee85492338
           PREFIX ${CMAKE_CURRENT_BINARY_DIR}
           UPDATE_DISCONNECTED ON)
     else()
