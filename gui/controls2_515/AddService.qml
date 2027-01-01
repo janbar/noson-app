@@ -41,9 +41,6 @@ MusicPage {
             sort.property: "title"
             sort.order: Qt.AscendingOrder
             sortCaseSensitivity: Qt.CaseInsensitive
-            filter.property: "normalized"
-            filter.pattern: new RegExp(normalizedInput(mainView.query), "i")
-            filterCaseSensitivity: Qt.CaseInsensitive
         }
 
         delegate: Card {
